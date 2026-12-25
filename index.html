@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Pink Wish 🎀</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display&family=Quicksand:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="bow">🎀</div>
+
+        <p class="top-text">A LITTLE LOVE • A LITTLE MAGIC</p>
+
+        <h1>Happy New Year</h1>
+
+        <h2 class="year">2027</h2>
+
+        <p class="subtitle">
+            Sending you a little pink happiness ♡
+        </p>
+
+        <p class="intro">
+            To all the beautiful souls who made my life
+            brighter, thank you for being here.
+            May this year bring you endless smiles,
+            sweet memories and happiness. 💗
+        </p>
+
+        <div class="decoration">୨୧ ♡ ✿ ♡ ୨୧</div>
+
+        <h2 class="heading">Who is this wish for?</h2>
+
+        <div class="cards">
+
+            <div class="card" id="friend" onclick="choose('friend')">
+                <span>🧸</span>
+                <h3>My Besties</h3>
+                <p>For my favourite crazy humans!</p>
+            </div>
+
+            <div class="card" id="love" onclick="choose('love')">
+                <span>💌</span>
+                <h3>My Loved Ones</h3>
+                <p>For the ones closest to my heart.</p>
+            </div>
+
+        </div>
+
+        <input type="text" id="name"
+        placeholder="Write their sweet name...">
+
+        <br>
+
+        <button onclick="wish()">Make a Wish ♡</button>
+
+        <div class="result" id="result">
+
+            <div class="bow">🎀</div>
+
+            <h2 id="wishTitle"></h2>
+
+            <p id="wishMessage"></p>
+
+            <p class="signature">Lots of love, always ♡</p>
+
+            <button onclick="copyWish()">Copy Wish 💌</button>
+
+            <button onclick="shareWish()">Share 💗</button>
+
+        </div>
+
+        <div class="decoration">♡ ˚ ༘ ⋆｡˚ ❀</div>
+
+        <footer>
+            MADE WITH LOVE & A LITTLE PINK MAGIC
+            <br><br>
+            HAPPY 2027 🎀
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
